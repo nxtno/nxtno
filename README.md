@@ -9,7 +9,7 @@ Doing it twice? Automate it.
 **Public projects**
 - [Data Analytics Portfolio](https://github.com/nxtno/data-analytics-portfolio)
 - [StockFlow](https://github.com/nxtno/stockflow) (warehouse management)
-- [Cretum](https://github.com/nxtno/cretum) (a modern kakeibo)
+- [Cretum](https://github.com/nxtno/cretum) (a modern kakeibo / household book)
 
 **On it**
 - AI agents (LangGraph, LangChain)
