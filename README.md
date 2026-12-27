@@ -1,4 +1,4 @@
-### Hi, I'm Gerrik
+### Hi, I'm nxtno
 
 Doing it twice? Automate it.
 
