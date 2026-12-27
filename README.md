@@ -1,6 +1,6 @@
 ### LET THE SCRIPT DO IT.
 
-Automation, data and AI.
+*Doing it twice? Automate it.*
 
 Yes, it's quiet here. That is on purpose: most builds stay private, a few get to go outside.
 
