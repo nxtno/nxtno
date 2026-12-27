@@ -12,9 +12,9 @@ Yes, it's quiet here. That is on purpose: most builds stay private, a few get to
 
 #### Focus
 
+- AI agents (LangGraph, LangChain)
 - Automation (n8n, Python)
 - Data (SQL, Tableau)
-- AI agents (LangGraph, LangChain)
 
 #### On it
 
