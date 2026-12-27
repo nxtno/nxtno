@@ -1,6 +1,6 @@
 ### LET THE SCRIPT DO IT.
 
-*Yes, it's quiet here. That is on purpose: most builds stay private, a few get to go outside.*
+*Yes, it's quiet here. That is on purpose: most builds stay private, a few get to go.*
 
 #### Public projects
 
